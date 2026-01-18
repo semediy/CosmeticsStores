@@ -1,0 +1,7 @@
+﻿services:
+  consoleapp4:
+    image: consoleapp4
+    build:
+      context: .
+      dockerfile: Dockerfile
+
